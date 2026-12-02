@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Форум (Web Storage)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Форум</h1>
+        <button id="themeBtn">Переключить тему 🌙</button>
+    </header>
+
+    <main>
+        <h2>Комментарии</h2>
+        
+        <!-- Форма добавления (черновик сохраняется в sessionStorage) -->
+        <div class="add-comment">
+            <textarea id="commentInput" placeholder="Напишите комментарий..." rows="3"></textarea>
+            <button id="addBtn">Отправить</button>
+        </div>
+
+        <!-- Список комментариев -->
+        <div id="commentsList">
+            <!-- Комментарии будут добавляться сюда через JS -->
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

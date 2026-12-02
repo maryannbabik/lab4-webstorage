@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #000;
+    transition: background-color 0.3s, color 0.3s;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центрируем контент */
+}
+
+/* Темная тема */
+body.dark-mode {
+    background-color: #222;
+    color: #eee;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+#themeBtn {
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background: #fff;
+    font-size: 14px;
+}
+
+body.dark-mode #themeBtn {
+    background: #333;
+    color: #fff;
+    border-color: #555;
+}
+
+main {
+    width: 100%;
+    max-width: 600px;
+}
+
+.add-comment {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    resize: vertical;
+    font-size: 14px;
+}
+
+body.dark-mode textarea {
+    background: #333;
+    color: #eee;
+    border-color: #555;
+}
+
+#addBtn {
+    align-self: flex-start;
+    padding: 8px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.comment {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+body.dark-mode .comment {
+    background: #333;
+}
+
+/* Стили для кнопок голосования */
+.vote-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.vote-btn {
+    background: none;
+    border: 1px solid #ccc;
+    padding: 5px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+body.dark-mode .vote-btn {
+    border-color: #555;
+    color: #eee;
+}
+
+.vote-btn:hover {
+    background: #f0f0f0;
+}
+
+body.dark-mode .vote-btn:hover {
+    background: #444;
+}
+
+/* Подсветка при выборе */
+.active-like {
+    border-color: #4CAF50 !important;
+    color: #4CAF50 !important;
+    background-color: rgba(76, 175, 80, 0.1) !important;
+}
+
+.active-dislike {
+    border-color: #f44336 !important;
+    color: #f44336 !important;
+    background-color: rgba(244, 67, 54, 0.1) !important;
+}
